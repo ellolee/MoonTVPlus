@@ -40,6 +40,13 @@
     "@headlessui/react": "^2.2.4",
     "@heroicons/react": "^2.2.0",
     "@libsql/client": "^0.15.0",
+    "@prisma/composer": "0.41.3",
+    "@prisma/composer-prisma-cloud": "0.41.3",
+    "@prisma/orm-family-sql": "8.0.0-rc.28",
+    "@prisma/orm-framework": "8.0.0-rc.28",
+    "@prisma/orm-postgres": "8.0.0-rc.28",
+    "@prisma/orm-target-postgres": "8.0.0-rc.28",
+    "@prisma/orm-toolchain": "8.0.0-rc.28",
     "@types/crypto-js": "^4.2.2",
     "@types/nprogress": "^0.2.3",
     "@types/qrcode": "^1.5.6",
@@ -57,6 +64,7 @@
     "clsx": "^2.0.0",
     "crypto-js": "^4.2.0",
     "edge-tts-universal": "^1.4.0",
+    "effect": "4.1.4",
     "flv.js": "^1.6.2",
     "framer-motion": "^12.18.1",
     "he": "^1.2.0",
@@ -75,6 +83,7 @@
     "nprogress": "^0.2.0",
     "opencc-js": "^1.0.5",
     "parse-torrent-name": "^0.5.4",
+    "pg": "^8.22.0",
     "qrcode": "^1.5.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -87,6 +96,7 @@
     "socket.io-client": "^4.8.1",
     "swiper": "^11.2.8",
     "tailwind-merge": "^2.6.0",
+    "temporal-polyfill": "^1.0.8",
     "vidstack": "^0.6.15",
     "xml2js": "^0.6.2",
     "xpath": "^0.0.34",
@@ -124,10 +134,19 @@
     "postcss": "^8.5.1",
     "prettier": "^2.8.8",
     "prettier-plugin-tailwindcss": "^0.5.0",
+    "prisma": "8.0.0-rc.41",
     "tailwindcss": "^3.4.17",
     "typescript": "^4.9.5",
     "vercel": "^50.4.10",
     "webpack-obfuscator": "^3.5.1"
   },
-  "packageManager": "pnpm@10.14.0"
+  "packageManager": "pnpm@10.14.0",
+  "pnpm": {
+    "overrides": {
+      "@effect/platform-bun": "4.1.4",
+      "@effect/platform-node": "4.1.4",
+      "@effect/platform-node-shared": "4.1.4",
+      "effect": "4.1.4"
+    }
+  }
 }
